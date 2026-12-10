@@ -2,7 +2,7 @@
 
 # Gabriel Nascimento
 
-### Senior SDET & Test Automation Architect · Quality Engineering Leader · AI-Driven Testing
+### Senior SDET & Test Automation Architect · Quality Engineering Leader · AI Engineering & Enablement
 
 📍 Lisbon, Portugal
 
@@ -33,15 +33,40 @@ I build QA functions and test platforms from the ground up: organisation-wide au
 | 🚀 | **CI feedback: 1h30 → 30 minutes** for a 2,000-test run | OEC |
 | 🧩 | **~50 microservices** on a Testing-as-a-Service platform | OEC |
 | ✍️ | **47% faster test creation** with a framework built from scratch | PartsTech |
+| 🤖 | **15+ MCP skills** built for AI agents across the test pyramid | OEC |
 | 🎓 | **5 QA engineers** mentored into automation | PartsTech |
 
 </div>
 
-## 🤖 AI in the SDLC
+## 🤖 AI engineering & enablement
 
-- **MCP skills** that let AI agents run unit, contract, performance, chaos and UI tests natively
-- **LLM evaluation frameworks** and **PR quality gates** that validate AI-generated code for accuracy, security compliance and hallucinations
-- **LLM-assisted** test-case generation, reporting and developer onboarding
+Most of my work today is putting AI agents to work inside the software delivery lifecycle, and making sure their output can be trusted. I build the tooling, the checks around it, and take it to the teams that use it.
+
+> **How I work:** forward-deployed style. I work alongside engineering teams, wire AI tooling into their real workflows and pipelines, and stay until it is part of how they ship.
+
+| Area | What I build |
+|:---|:---|
+| 🧠 **Agentic tooling (MCP)** | **15+ custom Model Context Protocol skills** integrated into the SDLC, so AI agents run unit, integration, database, contract, performance, chaos and UI tests natively |
+| 🔎 **Exploratory testing & E2E authoring** | Skills that let agents explore the application and write end-to-end tests from what they find |
+| ♻️ **Test redundancy detection** | A skill that finds duplicated tests across layers (unit, integration, E2E), so coverage is kept without paying for it twice |
+| 📏 **LLM evals** | Automated evaluation frameworks that continuously validate AI-generated code for accuracy, security compliance and hallucinations |
+| 🛡️ **AI guardrails & gates** | AI-based guardrails and quality gates built into the automation pipeline and pull requests, so AI-written changes meet the same bar as human-written ones before merge |
+| 🧪 **AI-assisted testing** | LLM-generated test cases and E2E and contract scripts, plus faster unit, integration, database and performance test authoring |
+| 📚 **AI for knowledge work** | Architecture Decision Records, real-time test reporting and developer onboarding accelerated with LLMs |
+| 🤝 **Enablement** | Rollout across multiple teams and four stacks (.NET, Java, Kotlin, TypeScript), on top of a Testing-as-a-Service platform used by around 50 microservices |
+
+```mermaid
+flowchart LR
+    A[Developer or AI agent] --> B[MCP skills]
+    B --> C[Unit]
+    B --> D[Contract]
+    B --> E[Performance]
+    B --> F[Chaos]
+    B --> G[UI / E2E]
+    C & D & E & F & G --> H[LLM evals]
+    H --> I[PR quality gates]
+    I --> J[Trusted merge]
+```
 
 ## 🛠️ Tech stack
 
@@ -66,6 +91,8 @@ I build QA functions and test platforms from the ground up: organisation-wide au
 
 **AI & developer experience**
 
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
+![GitHub Copilot](https://img.shields.io/badge/GitHub_Copilot-000000?style=flat-square&logo=githubcopilot&logoColor=white)
 ![MCP](https://img.shields.io/badge/Model_Context_Protocol-111111?style=flat-square)
 ![LLM Evals](https://img.shields.io/badge/LLM_Evals-6A1B9A?style=flat-square)
 ![Backstage](https://img.shields.io/badge/Backstage-9BF0E1?style=flat-square&logo=backstage&logoColor=black)
@@ -109,8 +136,8 @@ timeline
 
 - Architected standardised DevEx frameworks and a multi-tenant Testing-as-a-Service platform across .NET, Java, Kotlin and TypeScript, **adopted by around 50 microservices**
 - Applied fast-fail principles to **cut CI/CD feedback from 1h30 to 30 minutes** for a 2,000-test run
-- Built custom MCP skills so AI agents execute unit, contract, performance, chaos and UI testing natively
-- Developed LLM evaluation frameworks and PR quality gates for AI-generated code
+- Built **15+ custom MCP skills** (with Claude and GitHub Copilot) so AI agents execute unit, integration, database, contract, performance, chaos and UI testing natively, run exploratory testing, write E2E tests and detect duplicated tests across layers
+- Developed LLM evaluation frameworks and AI-based guardrails and quality gates for AI-generated code
 - Rolling out performance, E2E, chaos and contract testing inside the enterprise Turborepo, with AWS Distributed Load Testing provisioned via Terraform
 - Integrated Datadog APM tracing, real-time performance dashboards and chaos testing
 
